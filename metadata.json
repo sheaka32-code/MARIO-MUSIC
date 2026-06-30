@@ -1,0 +1,6 @@
+{
+  "name": "MARIO MUSIC",
+  "description": "Reproductor de música premium con logo MARIO MUSIC personalizado, potente ecualizador pro interactivo con curvas de frecuencia en tiempo real, visualizador dinámico y letras sincronizadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
